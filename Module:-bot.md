@@ -47,3 +47,28 @@ Parameter: raws
 List of banned words, LIST only,
 
 Automatically process list items as STR
+
+
+### Function: check_url(text:str, bypass:bool=True)
+
+Check if there is a URL in the string
+
+[Introduction of Parameter]
+
+Parameter: text
+
+The text to check
+
+Parameter: bypass
+
+Whether to bypass whitelisted urls. Default is True
+
+### Function: check_url_banned(text:str)
+
+Check whether the string contains a blacklisted URL
+
+[Introduction of Parameter]
+
+Parameter: text
+
+The text to check
