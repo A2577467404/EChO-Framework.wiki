@@ -6,6 +6,8 @@ Used to detect prohibited words, but not automatically screened
 
 You can customize prohibited words or use your own list of prohibited words. Simplified Chinese and British English are now supported, and more languages will be supported in the future
 
+This feature was added in 0.1RC2 and will be improved over time
+
 ## How to use
 
 ### Function: text_check(text:str, mode:int)
